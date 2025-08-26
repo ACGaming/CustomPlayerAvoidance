@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "cpa",
+    "name": "Custom Player Avoidance",
+    "description": "Social distancing made easy!",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/ACGaming/CustomPlayerAvoidance",
+    "authorList": ["ACGaming"],
+    "credits": "Ski_ for commissioning"
+  }
+]
